@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/daisyui.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="mx-auto lg:w-80 md:w-full">
+    <section class="py-6 mx-auto bg-gray-200 ">
+        <header>
+            <div class=" navbar">
+                <div>
+                    <img src="assets/Group.png" alt="">
+                </div>
+                <div class="grid ">
+                    <h2 class="text-2xl font-bold">$ <span id="mainbalance">45000</span></h2>
+                    <h>Available Balance</h>
+                </div>
+
+                <div class="navbar-end">
+                    <a class="btn">Log Out</a>
+                </div>
+            </div>
+            <section class="mt-10">
+                <h1 class="pl-3 pr-3 mb-2 text-2xl font-bold">Welcome to Payooo!</h1>
+                <p class="pl-3 pr-3">Enjoy easy and convenient financial services with us. Cashout charge is low and</p>
+
+                <div class="grid grid-cols-3 gap-2 p-2 cards mt-14">
+                    <div id="add-money-box" class="p-4 text-center border rounded-sm cursor-pointer box">
+                        <img class="w-8 mx-auto" src="./assets/wallet1.png" alt="">
+                        <h3>Add Money</h3>
+                    </div>
+                    <div id="cashout-box" class="p-4 text-center border rounded-sm box">
+                        <img class="w-8 mx-auto" src="./assets/send1.png" alt="">
+                        <h3>Cash out</h3>
+                    </div>
+                    <div class="p-4 text-center border rounded-sm box">
+                        <img class="w-8 mx-auto" src="./assets/money1.png" alt="">
+                        <h3>Pay Bill</h3>
+                    </div>
+                    <div class="p-4 text-center border rounded-sm box">
+                        <img class="w-8 mx-auto" src="./assets/bonus1.png" alt="">
+                        <h3>Transfer money</h3>
+                    </div>
+                    <div class="p-4 text-center border rounded-sm box">
+                        <img class="w-8 mx-auto" src="./assets/purse1.png" alt="">
+                        <h3>get Bonus</h3>
+                    </div>
+                    <div class="p-4 text-center border rounded-sm box">
+                        <img class="w-8 mx-auto" src="./assets/transaction1.png" alt="">
+                        <h3>Transaction history</h3>
+                    </div>
+                </div>
+
+                <section id="addmoney">
+                    <h2 class="pl-4 pr-3">Add money</h2>
+
+                    <div class="flex-col hero-content lg:flex-row-reverse">
+
+                        <div class="w-full max-w-sm shadow-2xl card shrink-0">
+                            <div class="card-body">
+                                <legend>Select Bank</legend>
+                                <select class="select">
+                                    <option disabled selected>Select bank</option>
+                                    <option value="Bkash">Bkash</option>
+                                    <option value="Nagad">nagad</option>
+                                    <option value="dbbl">DBBL</option>
+                                </select>
+                                <fieldset class="fieldset">
+                                    <label class="fieldset-label">Acount number</label>
+                                    <input id="Acount-nunber" value="01743637814" type="number" maxlength="11"
+                                        class="input" placeholder="type your  number" required />
+                                    <label class="fieldset-label">Amount </label>
+                                    <input id="amount" type="text" maxlength="11" class="input"
+                                        placeholder="type your  Amount" required />
+                                    <label class="fieldset-label">PIN</label>
+                                    <input id="pin" type="text" class="input" placeholder="type your PIN" required />
+                                    <div><a class="link link-hover">Forgot password?</a></div>
+                                    <button id="add-money" type="submit" id="login-btn"
+                                        class="mt-4 bg-blue-700 btn btn-neutral">Add money</button>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <section id="cashout" class="pl-4 pr-3">
+                    <h2 class="pl-4 pr-3">Cash out </h2>
+                    <div class="w-full max-w-sm shadow-2xl card shrink-0">
+                        <div class="card-body">
+                            <legend>Select Bank</legend>
+                            <select class="select">
+                                <option disabled selected>Select bank</option>
+                                <option value="Bkash">Bkash</option>
+                                <option value="Nagad">nagad</option>
+                                <option value="dbbl">DBBL</option>
+                            </select>
+                            <fieldset class="fieldset">
+                                <label class="fieldset-label">Acount number</label>
+                                <input value="01743637814" id="Acount-nunber2" type="number" maxlength="11"
+                                    class="input" placeholder="type your  number" required />
+                                <label class="fieldset-label">Amount </label>
+                                <input id="cashout-amount" type="number" maxlength="11" class="input"
+                                    placeholder="type your  Amount" required />
+                                <label class="fieldset-label">PIN</label>
+                                <input id="chashout-pin" type="text" class="input" placeholder="type your PIN"
+                                    required />
+                                <div><a class="link link-hover">Forgot password?</a></div>
+                                <button id="cashout-btn" type="submit" id="login-btn"
+                                    class="mt-4 bg-blue-700 btn btn-neutral">Cashout</button>
+                            </fieldset>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    
+                </section>
+            </section>
+        </header>
+    </section>
+    <script src="js/addMoney.js"></script>
+    <script src="js/change.js"></script>
+    <script src="js/cashout.js"></script>
+
+
+</body>
+
+</html>
+
